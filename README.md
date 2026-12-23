@@ -4,6 +4,12 @@ It’s 6 PM. Can you sneak out of the office? Or would you rather go straight ho
 
 [中文介绍](README.zh-CN.md) · [Press kit](PRESS.md) · [Feedback](https://github.com/godbasin/kitty-games/issues/new)
 
+Scan with your iPhone
+
+| Kitty Run · 下班了喵 | Kitty Home · 有猫了喵 |
+| :---: | :---: |
+| <a href="https://apps.apple.com/app/apple-store/id6849708743?pt=129989785&ct=kr_gh_repo&mt=8"><img src="run/ios.png" alt="Kitty Run App Store QR" width="148"></a> | <a href="https://apps.apple.com/app/apple-store/id6847158600?pt=129989785&ct=kh_gh_repo&mt=8"><img src="home/ios.png" alt="Kitty Home App Store QR" width="148"></a> |
+
 ## Kitty Run: Off Work Meow
 
 [**Download Kitty Run on the App Store**](https://apps.apple.com/app/apple-store/id6849708743?pt=129989785&ct=kr_gh_repo&mt=8) · [Watch the printer escape · MP4](run/printer.mp4)

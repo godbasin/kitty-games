@@ -2,6 +2,12 @@
 
 [English](README.md) · [媒体素材](PRESS.md) · [反馈问题](https://github.com/godbasin/kitty-games/issues/new)
 
+用 iPhone 扫码下载
+
+| Kitty Run · 下班了喵 | Kitty Home · 有猫了喵 |
+| :---: | :---: |
+| <a href="https://apps.apple.com/app/apple-store/id6849708743?pt=129989785&ct=kr_gh_repo&mt=8"><img src="run/ios.png" alt="Kitty Run App Store QR" width="148"></a> | <a href="https://apps.apple.com/app/apple-store/id6847158600?pt=129989785&ct=kh_gh_repo&mt=8"><img src="home/ios.png" alt="Kitty Home App Store QR" width="148"></a> |
+
 ## 下班了喵 · Kitty Run
 
 六点了，门禁卡在柜顶，老板却在电梯前巡逻。是先躲进纸箱，还是借打印机的动静溜过去？横屏潜行跑酷，共 12 关。首次启动需使用 Apple 登录。
